@@ -1,155 +1,182 @@
-# Shopify Dual-Store P&L Analysis & Financial Reconciliation Engine (Excel Template & Free Web Calculator)
+# Shopify Dual-Store P&L Analysis & Financial Reconciliation Excel Template (Bundle COGS, Multi-Currency OPEX & Bank/Wise Matching)
+
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/838d93dd-8e60-48e3-ba3b-24747fcb717f" />
 
+A **Shopify Dual-Store P&L Analysis and Financial Reconciliation Excel Template (`.xlsx`)** built for multi-store Shopify operators, e-commerce bookkeepers, and Fractional CFOs. It transforms fragmented **Shopify product-level sales CSV exports**, **SKU and Bundle Bill of Materials (BOM) landed costs**, **multi-currency operating expenses (`USD`, `EUR`, `AED`)**, and **bank or Wise statement CSVs** into a traceable, side-by-side monthly management P&L and exception audit—without macros or enterprise ERP overhead.
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
-![Platform: Browser + Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-2251FF)
-![Tool Type: E-Commerce Financial Decision Support](https://img.shields.io/badge/Tool-Financial%20Decision%20Support-051C2C)
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/) — Explore a representative dual-store P&L and reconciliation workflow in your browser with pre-loaded sample data. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, permanent SKU and Bundle BOM master maintenance, full Wise/bank CSV matching, or offline month-end archiving.
 
-**The Shopify Dual-Store P&L Analysis & Reconciliation Engine is a free e-commerce profit and loss (P&L) Excel template and browser-based financial calculator designed for multi-store Shopify operators. Automatically reconcile Shopify sales exports, calculate SKU-level and Bundle cost of goods sold (COGS), allocate multi-currency operating expenses (OPEX), and match Wise or bank statement transactions in one repeatable monthly bookkeeping workflow—without buying expensive ERP software.**
-
-> **Start your monthly e-commerce profit audit in seconds.** No signup. No software installation. 100% free to use.
->
-> - [🌐 Launch the Free Interactive Shopify P&L Web Calculator in Your Browser (Instant Sandbox Preview)](https://hyvoid.github.io/shopify-Financial-Reconciliation/)
-> - [📥 Download the Repeatable Multi-Store Shopify P&L & Bank Reconciliation Excel Workbook (.xlsx)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)
-
-Both the interactive web calculator and the downloadable Microsoft Excel workbook solve the same core e-commerce accounting challenge: transforming fragmented **Shopify CSV sales exports**, **SKU unit economics**, **multi-currency FX expenses (USD, EUR, AED)**, and **Wise/bank payout records** into an audit-ready, traceable **monthly management P&L statement**. While the browser version offers an instant zero-setup sandbox, the Excel template is engineered for permanent offline financial record-keeping, automated month-end close calculations, and granular transaction-level reconciliation.
+**Use the Excel workbench:** [Get the Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel) — Run repeatable month-end close reconciliations locally on your own Shopify exports and bank statements, customize store FX rates and shared OPEX splits, and retain permanent offline financial records.
 
 ---
 
-## What This Shopify P&L & Cost Accounting Template Tracks (Pain-Point to Solution Mapping)
+## Browser Demo vs. Excel Workbook at a Glance
 
-| E-Commerce Financial Pain Point | High-Frequency Accounting Blind Spot | Automated Tracking & Resolution in This Engine |
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience designed to show how dual-store margin calculations, Bundle COGS rollups, and reconciliation checks work before you adopt the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete offline operational tool structured across seven modular worksheets (`01_Control_Settings` through `07_Monthly_Review`).
+
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+| :--- | :---: | :---: |
+| **Best For** | Exploring the dual-store P&L and reconciliation logic on sample data | Running recurring monthly bookkeeping closes, Bundle costing, and bank/Wise audits on real store data |
+| **Access & Format** | Free browser walkthrough (no installation or signup required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)) |
+| **Privacy & Offline Use** | Runs in a web browser; use synthetic test figures only | Runs fully offline on your local computer; sales exports, unit costs, and bank statements stay in your own files |
+| **Save & Month-End Archiving** | Session-based trial only | Save dated local monthly snapshots and roll baseline P&L comparisons forward every cycle |
+| **Sales-to-Platform Reconciliation** | Representative preview | Dedicated `02_Shopify_Sales_Import` cross-checking raw SKU CSV totals against official Shopify monthly summaries |
+| **SKU & Bundle BOM Cost Rollup** | Simplified illustration | Dedicated `03_Product_Cost_Master` dynamically summing child component costs per Bundle with missing-cost flags |
+| **Multi-Currency OPEX & Shared Splits** | Representative calculation | Dedicated `04_Expense_FX_Input` converting `USD`/`EUR`/`AED` expenses at locked rates and splitting shared overhead (e.g., 60%/40%) |
+| **Bank & Wise Statement Matching** | — or limited preview | Dedicated `05_Bank_Wise_Recon` matching statement CSVs against expense IDs to surface unmatched withdrawals, duplicates, and variances |
+| **Dual-Store P&L & MoM Variance** | Basic summary view | Full `06_PL_Calculation` and `07_Monthly_Review` with MoM profit/margin shifts and dynamic unresolved-exception lists |
+| **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native Excel dynamic-array formulas (`XLOOKUP`, `XMATCH`, `SUMIFS`, `COUNTIFS`, `FILTER`); zero VBA macros |
+
+*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel).*
+
+---
+
+## What It Helps You Track
+
+Two Shopify storefronts can look healthy inside Shopify Analytics while unmapped bundle costs, unallocated shared overhead, and unrecorded Wise/bank charges silently erode real net profit. This workbook resolves six recurring multi-store e-commerce bookkeeping challenges:
+
+| User Question / E-Commerce Pain Point | What the Workbook Handles | Result or Decision Supported |
 | :--- | :--- | :--- |
-| **Multi-Store Profitability Distortion** | Difficulty comparing an International (USD) store against a European (EUR) store on an apples-to-apples basis. | **Store-Level Unit Economics:** Tracks gross revenue, landed COGS, gross profit, allocated OPEX, net profit margin, and average profit per order across dual storefronts. |
-| **Unmapped Bundle & Kit COGS** | Bundled SKUs show $0 cost in basic Shopify reports, artificially inflating gross margins and misleading ad spend (ROAS). | **Automated Bundle BOM Rollup:** Calculates true Bundle COGS dynamically from individual component SKU quantities and unit costs via Bill of Materials (BOM) mapping. |
-| **Multi-Currency Expense Chaos** | SaaS subscriptions, 3PL fees, and ad bills paid in USD, EUR, and AED are mixed without standardized FX rates. | **Centralized FX Normalization & OPEX Allocation:** Converts foreign-currency expenses into a unified reporting currency and splits shared overhead by custom percentages (e.g., 60%/40%). |
-| **Shopify CSV Export Discrepancies** | Product-level CSV exports fail to match the Shopify Analytics monthly sales summary due to omitted rows or timing cutoffs. | **Sales-to-Platform Reconciliation:** Cross-checks imported SKU-level sales totals against official Shopify monthly summary figures, triggering variance alerts beyond your tolerance threshold. |
-| **Hidden Bank & Wise Fee Leakage** | Recurring SaaS charges, ad spend, or Wise transfer fees appear on bank statements but are forgotten in the manual expense tracker. | **Bank & Wise Statement Matching:** Reconciles declared operating expenses against actual bank and Wise CSV transaction logs, flagging unmatched withdrawals, amount variances, and duplicate IDs. |
-| **Unnoticed Margin Erosion** | Month-over-month (MoM) cost creep in shipping, fulfillment, or marketing goes undetected until cash flow dries up. | **MoM Variance & Margin Alerts:** Automatically calculates month-over-month profit shifts, margin compression, and expense spikes with configurable red-flag thresholds. |
+| **Can I trust that our product CSV exports match Shopify's monthly totals?** | Cross-checks imported SKU-level sales totals against official Shopify monthly summaries in `02_Shopify_Sales_Import` against your configured tolerance threshold. | Flags truncated exports, omitted rows, or cutoff mismatches before revenue enters the P&L. |
+| **What is the real landed COGS of our promotional bundles and multipacks?** | Maps every Bundle SKU to its underlying child SKUs and quantities in `03_Product_Cost_Master`, dynamically summing component landed costs. | Prevents unmapped `$0` bundle costs from inflating gross margins and distorting ROAS/CPA ad targets. |
+| **Which storefront is genuinely profitable after shared overhead and FX?** | Normalizes `USD`, `EUR`, and `AED` expenses at centralized reporting rates in `04_Expense_FX_Input` and splits shared OPEX by configurable ratios (e.g., 60% / 40%). | Delivers apples-to-apples store unit economics (revenue, COGS, gross profit, allocated OPEX, net margin, profit per order) in `06_PL_Calculation`. |
+| **Are forgotten SaaS renewals, ad bills, or Wise fees missing from our ledger?** | Reconciles declared expenses against corporate bank and Wise CSV transaction logs in `05_Bank_Wise_Recon` using transaction reference IDs. | Exposes unmatched cash outflows, amount variances beyond tolerance, and duplicate transaction IDs for documented disposition. |
+| **Is margin compression or fulfillment cost creep building month over month?** | Compares the current reporting month against the prior baseline month in `06_PL_Calculation` with configurable margin warning triggers. | Surfaces MoM profit shifts, expense spikes, and net margin drops early inside `07_Monthly_Review`. |
+| **How do we confirm all data checks passed before sharing monthly numbers?** | Feeds period, sales, SKU/BOM cost, FX, OPEX split, and bank reconciliation status into the **Global Validation Status Panel** in `01_Control_Settings`. | Gives founders and finance managers a single pre-review gate before relying on executive P&L figures. |
 
 ---
 
-## Common Shopify Bookkeeping & Multi-Store Reconciliation Problems Solved
+## Quick Start Workflow
 
-| E-Commerce Accounting Problem | Manual Spreadsheet / Standard Shopify Reporting (Without This Tool) | Automated Dual-Store P&L Engine (With This Tool) |
+The workbook is built as a repeatable **month-end close workflow** across four stages:
+
+### Step 1: Configure Reporting Period, FX Rates & Thresholds (`01_Control_Settings`)
+Set your **reporting month**, **comparison baseline month**, **store base currencies** (e.g., `USD` and `EUR`), **monthly reporting FX conversion rates**, **shared OPEX allocation split** (illustrative default: 60% / 40%), **reconciliation tolerance threshold** (illustrative default: `5.00`), and **net profit margin warning triggers**.
+
+### Step 2: Import Shopify Sales, Cost Master, Expenses & Bank/Wise CSVs (`02` through `05`)
+Populate the four standardized operational input sheets:
+1. **`02_Shopify_Sales_Import`:** Enter official Shopify monthly summary totals and paste product-level sales CSV exports for both storefronts.
+2. **`03_Product_Cost_Master`:** Maintain individual SKU landed unit costs and Bundle Bill of Materials (BOM) component mappings.
+3. **`04_Expense_FX_Input`:** Record operating expenses (marketing, SaaS, 3PL, payroll) in original billing currencies (`USD`, `EUR`, `AED`), tagged as store-specific or shared.
+4. **`05_Bank_Wise_Recon`:** Import monthly corporate bank and Wise multi-currency statement CSVs while preserving transaction reference IDs.
+
+### Step 3: Clear Validation Alerts & Unmatched Bank Items (`01_Control_Settings` & `05_Bank_Wise_Recon`)
+Inspect the **Global Validation Status Panel** in `01_Control_Settings` before reviewing profit totals. Resolve any flagged items—such as sales-export variances, newly launched unmapped SKUs, missing Bundle component costs, invalid OPEX categories, or unmatched bank/Wise withdrawals (recording audit dispositions for valid non-expense items like internal transfers).
+
+### Step 4: Review Dual-Store P&L, MoM Variance & Archive Monthly (`06_PL_Calculation` & `07_Monthly_Review`)
+Inspect side-by-side store P&L statements and MoM variance tables in `06_PL_Calculation`, then review executive KPIs and any remaining open reconciliation items in `07_Monthly_Review`. Save a dated local archive of the workbook alongside your raw CSV exports to preserve a clean audit trail.
+
+> **Browser Demo vs. Full Excel Scope:** You can preview the dual-store P&L layout and core logic with sample inputs in the [Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/). Importing your own Shopify and Wise/bank CSVs, maintaining permanent SKU and Bundle BOM tables, documenting reconciliation dispositions, and archiving monthly closes require the [Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Multi-Store Shopify Profitability (and 4 Costly Blind Spots)
+
+> **Core Principle:** Storefront dashboards measure gross order flow, and bank balances measure cash timing—neither shows true store profitability. Reliable e-commerce P&L decisions require **reconciled sales totals**, **component-level Bundle COGS**, **FX-normalized shared OPEX splits**, and **bank-verified expense completeness** inside one controlled monthly close.
+
+Multi-store Shopify operators routinely run into four financial illusions when relying on native platform reports or manual expense trackers:
+
+#### 1. The "Fake High Margin" Blind Spot (Unmapped Bundle & Multipack COGS)
+* **What happens in practice:** A brand sells a promotional 3-pack bundle on Shopify for USD 60.00. Shopify records the full revenue, but the bundle SKU carries no mapped unit cost—showing `$0.00` COGS and an apparent $100\%$ gross margin instead of the actual component cost of USD 30.00 (USD 18.00 + USD 12.00 = $50\%$ gross margin).
+* **Why the common approach fails:** Static SKU tables treat bundles as standalone items rather than assemblies of physical warehouse SKUs.
+* **The consequence:** Marketing teams set acquisition targets (CPA/ROAS) assuming USD 60.00 in gross margin—for example, spending USD 40.00 to acquire a customer on an order that only generates USD 30.00 in gross profit, losing USD 10.00 in cash on every sale.
+* **How this workbook addresses it:** `03_Product_Cost_Master` applies a **Bundle Bill of Materials (BOM)** rollup that sums component quantities times unit landed costs automatically and raises a validation flag in `01_Control_Settings` if any active SKU or bundle component lacks a valid cost.
+
+#### 2. The "Star Store vs. Subsidized Store" Blind Spot (Shared Overhead & Currency Distortion)
+* **What happens in practice:** A brand runs an International store in `USD` and a European store in `EUR`, paying USD 2,000/month for Klaviyo, Shopify apps, and creative retainers on a US corporate card. All shared overhead is booked against the International store, while mixed-currency expenses are copied without locked monthly exchange rates.
+* **Why the common approach fails:** One storefront absorbs $100\%$ of shared infrastructure while the secondary storefront appears artificially profitable, and inconsistent FX rates introduce noise into margin comparisons.
+* **The consequence:** Leadership allocates inventory and ad budgets toward the subsidized storefront while starving the store that is actually carrying shared overhead.
+* **How this workbook addresses it:** `04_Expense_FX_Input` converts all `USD`, `EUR`, and `AED` expenses using centralized monthly reporting FX rates from `01_Control_Settings` and allocates tagged shared expenses across stores using explicit split percentages (validated to total $100\%$).
+
+#### 3. The "Clean Ledger, Missing Cash" Blind Spot (Unreconciled Bank & Wise Outflows)
+* **What happens in practice:** An operator types vendor invoices into an expense tab, checks that every row has a category, and distributes the monthly P&L—missing an auto-renewed annual SaaS charge, an ad-platform threshold bill, and Wise international transfer fees that cleared the bank account.
+* **Why the common approach fails:** Internal spreadsheet checks can only validate rows that were entered; they cannot detect real cash outflows that were forgotten.
+* **The consequence:** Reported net profit looks healthy while cash quietly drains out of the operating account.
+* **How this workbook addresses it:** `05_Bank_Wise_Recon` forces a transaction-level cross-check between declared expenses and raw Bank/Wise statement CSVs, dynamically filtering unmatched withdrawals, amount variances above tolerance, and duplicate IDs onto `07_Monthly_Review` until each item receives a documented disposition.
+
+#### 4. The "Truncated Export" Blind Spot (CSV Totals Drifting From Platform Summaries)
+* **What happens in practice:** An analyst exports a product-level Shopify CSV and builds the monthly P&L without confirming it equals Shopify's official monthly sales summary.
+* **Why the common approach fails:** Timezone cutoffs, omitted order rows, partial refunds, or incomplete store exports silently drop revenue from SKU-level CSVs while formulas still compute cleanly without Excel errors.
+* **The consequence:** Inventory, gross margin, and MoM variance reviews rely on an incomplete revenue base.
+* **How this workbook addresses it:** `02_Shopify_Sales_Import` compares aggregated SKU-level CSV revenue directly against entered official Shopify monthly summary totals and triggers an alert whenever the discrepancy exceeds the configured tolerance threshold.
+
+### Why Understanding Dual-Store P&L Reconciliation Is Easy — But Applying It Yourself Breaks Down
+
+The individual accounting concepts—gross margin, shared-cost splitting, and bank matching—are easy to explain. Executing all of them consistently every month-end in a homemade spreadsheet breaks down because six operational variables interact simultaneously:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **Shopify Sales Totals Do Not Match CSV Exports** | Product-level CSV exports silently drop canceled orders, partial refunds, or timezone-shifted records without warning the analyst. | **Automated Top-Down Sales Reconciliation:** Compares official Shopify monthly gross/net totals directly against aggregated SKU-level CSV imports and flags discrepancies exceeding your tolerance. |
-| **Bundle & Multipack COGS Are Incomplete** | Promotional bundles and multipacks carry $0 or manually guessed costs, overstating product gross margin by 30%–50%. | **Dynamic BOM Component Costing:** Multiplies component SKU unit costs by bundle quantities automatically, isolating unmapped SKUs in a central validation panel before reporting. |
-| **Multi-Currency OPEX Distorts Store Comparisons** | USD, EUR, and AED invoices are summed raw or converted with inconsistent daily exchange rates across separate tabs. | **Standardized FX Parameter Control:** Applies locked monthly reporting exchange rates across all expense declarations and bank reconciliation logs for consistent cross-border comparison. |
-| **Shared Overhead Penalizes a Single Storefront** | One primary Shopify store absorbs 100% of shared Klaviyo, agency, or software bills, making the secondary store look artificially profitable. | **Configurable Shared Expense Allocation:** Splits shared operating expenses cleanly across stores using customizable allocation ratios (e.g., 60% International / 40% Europe). |
-| **Unrecorded Bank & Wise Charges Eat Into Cash Flow** | The manual expense ledger misses auto-renewed SaaS tools, foreign transaction fees, or ad charges hitting Wise and corporate cards. | **Transaction-Level Bank & Wise Audit:** Matches bank/Wise statement lines against expense IDs to expose unrecorded expenses, duplicate entries, and FX settlement gaps. |
-| **Month-End Close Takes Days of Formula Repair** | Finance managers rebuild `VLOOKUP` chains, fix broken `#REF!` errors, and rewrite executive commentary from scratch every month. | **Repeatable Dynamic-Array Workflow:** Locks in `XLOOKUP`, `SUMIFS`, and `FILTER` models so you simply paste new monthly CSVs, clear flagged exceptions, and generate instant management summaries. |
+| **Bundle BOM Component Rollups** | Updating a single component's landed cost forces manual recalculation of every multipack or seasonal kit that includes it, leaving stale bundle margins behind. | Links component unit costs in `03_Product_Cost_Master` dynamically to Bundle rows via `SUMIFS` and dynamic spill ranges (`#`). |
+| **Cross-Period Cutoff Contamination** | Pasting a CSV containing carryover dates from the prior or following month silently inflates monthly revenue or expense sums. | Locks active reporting and baseline periods centrally in `01_Control_Settings` and validates imported transaction dates against the selected period. |
+| **Multi-Currency Expense Normalization** | Summing `USD`, `EUR`, and `AED` rows with scattered cell-level FX multipliers creates silent formula inconsistencies across tabs. | Centralizes ISO currency validation and locked monthly reporting FX rates in `01_Control_Settings`, applied uniformly across `04_Expense_FX_Input` and `05_Bank_Wise_Recon`. |
+| **Shared OPEX Ratio Governance** | Ad-hoc store splits occasionally total $90\%$ or $110\%$, silently omitting or double-counting corporate overhead. | Enforces configurable shared allocation ratios in `01_Control_Settings` and validates that store split percentages sum to $100\%$. |
+| **Bank/Wise ID Matching & Duplicate Detection** | Re-pasting overlapping bank export date ranges duplicates expenses, while manual tick-marking misses subtle FX settlement differences. | Uses `XLOOKUP`, `XMATCH`, `COUNTIFS`, and `ABS` tolerance checks in `05_Bank_Wise_Recon` to flag unmatched lines, duplicate IDs, and variances automatically. |
+| **Formula Maintenance Across Monthly Closes** | Rebuilding `VLOOKUP` ranges and manually filtering exception tabs every month introduces `#REF!` errors and slows down close reviews. | Uses dynamic-array `FILTER` outputs and structured seven-sheet separation so monthly refreshes require pasting new CSVs rather than rebuilding logic. |
 
----
+### Everyday DIY Spreadsheets vs. This Workbook
 
-## Step-by-Step Tutorial: How to Run Your Monthly Shopify P&L & Bank Reconciliation
+Experienced bookkeepers can build custom e-commerce close sheets from scratch given enough time. The practical difference is repeatability, audit traceability, and pre-review error control across every month-end cycle:
 
-This system is engineered as a **repeatable month-end close workflow** rather than a disposable calculator. Follow this 4-step tutorial to audit your numbers—starting with a zero-risk browser test and transitioning to the permanent Excel template for ongoing monthly bookkeeping.
-
-### Step 1: Test the Logic & Configure Reporting Parameters (`01_Control_Settings`)
-**Action:** [Launch the Free Interactive Browser Calculator](https://hyvoid.github.io/shopify-Financial-Reconciliation/) to explore the pre-loaded sample data, or open the `01_Control_Settings` tab in your workbook.  
-Define your **reporting month**, **comparison baseline month**, **base reporting currencies (USD/EUR)**, **monthly FX conversion rates**, **shared OPEX allocation split** (default example: `60% / 40%`), **reconciliation tolerance threshold** (default: `5.00`), and **net profit margin warning triggers**.
-
-### Step 2: Import Shopify Sales CSVs, SKU Landed Costs & Bank Statements
-**Action:** Populate the four standardized data input worksheets using your raw e-commerce exports:
-1. **`02_Shopify_Sales_Import`:** Paste your monthly Shopify product-level sales CSV exports for both stores.
-2. **`03_Product_Cost_Master`:** Enter individual SKU landed unit costs and define your **Bundle Bill of Materials (BOM)** component mappings.
-3. **`04_Expense_FX_Input`:** Log monthly operating expenses (marketing, SaaS, 3PL, payroll) in their original billing currencies (`USD`, `EUR`, `AED`) and tag them as store-specific or shared.
-4. **`05_Bank_Wise_Recon`:** Import your monthly corporate bank and **Wise multi-currency statement CSVs** using preserved transaction reference IDs.
-
-### Step 3: Audit Discrepancies & Review Dual-Store P&L Margins
-**Action:** Check the **Global Validation Status Panel** in `01_Control_Settings` first. Resolve all flagged exceptions—such as unmapped new SKUs, missing Bundle component costs, invalid OPEX categories, or unmatched Wise bank withdrawals—before trusting the bottom line.  
-Once validation checks pass, inspect **`06_PL_Calculation`** for side-by-side store P&L statements and **`07_Monthly_Review`** for executive variance commentary and open reconciliation items.
-
-### Step 4: Download the Reusable Excel Template for Permanent Monthly Archiving
-**Action:** Once you have validated how the engine catches hidden profit leaks in the browser preview, transition to the offline spreadsheet for your real business records.  
-👉 **[Download the Full Shopify Dual-Store P&L Excel Workbook (.xlsx)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)** to save local monthly snapshots, customize your SKU catalog permanently, keep sensitive financial data 100% offline, and roll your baseline numbers forward every month-end in under 15 minutes.
-
----
-
-## The Business Logic & Methodology: Fixing E-Commerce Profit Blind Spots (For Non-Accountants)
-
-You do not need a degree in accounting to run a profitable Shopify brand—but relying solely on your **Shopify Analytics dashboard** or your **bank account balance** creates dangerous commercial blind spots. 
-
-Many founders and store operators scale ad spend or expand into new markets believing they are profitable, only to discover months later that cash is disappearing. This engine was built to translate complex accounting rules into plain, actionable business logic that protects you from **four common e-commerce profit illusions**:
-
-### 1. The "Fake High Margin" Illusion (Why Bundles Silently Destroy ROAS)
-* **The Blind Spot:** When you create a promotional bundle or multipack in Shopify (e.g., a 3-pack selling for $60), Shopify records the $60 sale, but often has no idea that the bundle actually pulled three separate items from your warehouse costing $18 + $12 = $30 in total. If that bundle's cost is left blank or recorded as $0 in your spreadsheet, your report claims you made **$60 in pure gross profit (100% margin)** instead of the real **$30 (50% margin)**.
-* **The Business Consequence:** Thinking you have $60 of margin per order, you tell your media buyer to spend up to $40 per acquisition (CPA) on Meta or Google Ads. In reality, every single sale is losing you $10 in cash.
-* **How Our Logic Fixes It:** The engine uses a **Bill of Materials (BOM) rollup**. You only enter the cost of your single items once. Whenever a bundle sells, the workbook automatically adds up the exact cost of the individual pieces inside it—and triggers a loud warning if any bundle is missing its ingredient list.
-
-### 2. The "Star Store vs. Loser Store" Illusion (Shared Expense & Currency Distortion)
-* **The Blind Spot:** Suppose you run a US store (in USD) and a European store (in EUR). You pay $2,000/month for Klaviyo, Shopify apps, and a creative agency from your US credit card, even though both stores use those tools.
-* **The Business Consequence:** Because the US store pays the whole bill, its profit looks weak, while the European store looks like a high-margin winner because it gets a "free ride" on software and marketing overhead. Worse, mixing EUR revenue with USD expenses without a locked exchange rate makes your margins swing wildly based on how you copy-paste numbers.
-* **How Our Logic Fixes It:** You simply tag an expense as "Shared" and set a fair split rule once (for example, 60% US / 40% Europe). The engine automatically converts currencies at a standardized rate and divides the bill fairly, showing you which store is genuinely generating cash on its own merits.
-
-### 3. The "Invisible Cash Leak" Illusion (Why Your Expense List Is Never Complete)
-* **The Blind Spot:** Most small businesses track expenses by typing invoices into a spreadsheet. But what about the annual SaaS tool that auto-renewed on Wise, the extra Meta ad threshold charge, or the hidden international wire fee? If you forget to type it into your expense tab, your P&L report still looks "clean" and error-free—it just overstates your net profit.
-* **The Business Consequence:** You make hiring or inventory purchasing decisions based on phantom profits that have already left your bank account.
-* **How Our Logic Fixes It:** Instead of trusting human memory, the workbook forces a **two-way handshake** between your expense list and your actual **Bank / Wise statement CSV**. If money left your bank account but isn't on your expense list, the engine highlights the exact transaction as an "Unmatched Item" so nothing slips through the cracks.
-
-### 4. Summary of the 5-Step Commercial Decision Framework
-
-| Core Business Question | Plain-English Methodology | Commercial Decision Protected |
+| Real-World Challenge | Common DIY / Standard Shopify Report Approach | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **1. Can I trust my sales numbers?** | Cross-check raw Shopify CSV exports against official monthly platform summaries. | Prevents making inventory or budget decisions on incomplete or truncated sales exports. |
-| **2. Am I actually making money on every SKU & Bundle?** | Link every sold item and bundle back to its true component unit cost. | Stops you from scaling unprofitable ad campaigns on products with understated COGS. |
-| **3. Which store deserves more capital?** | Convert all currencies to a single baseline and split shared overhead fairly. | Ensures you invest growth capital into the genuinely profitable region, not the subsidized one. |
-| **4. Where did my actual cash go?** | Match every recorded expense against real bank and Wise withdrawals. | Exposes forgotten software subscriptions, billing errors, and unrecorded operating costs. |
-| **5. What changed since last month?** | Compare current margins and expense categories against last month's locked baseline. | Catches fulfillment cost creep or margin compression early before it hurts cash flow. |
-
-*Important Scope Note: This engine is a management decision-support and financial reconciliation tool. It empowers operators to see true unit economics before making commercial bets, but it does not replace statutory tax filing, formal GAAP/IFRS inventory audits, or certified public accounting (CPA) sign-offs.*
+| **Shopify CSV Completeness** | Accepts product-level CSV sums at face value without checking against Shopify monthly summaries. | Reconciles imported SKU sales directly against official platform summaries inside `02_Shopify_Sales_Import` against a set tolerance. |
+| **Bundle & Multipack COGS** | Leaves bundles at `$0` or updates costs manually whenever component prices change. | Rolls up Bundle COGS dynamically from component BOM mappings in `03_Product_Cost_Master` and flags missing costs centrally. |
+| **Dual-Store FX & Shared Overhead** | Books shared SaaS and agency bills to whichever store paid the card, mixing currencies across tabs. | Normalizes `USD`/`EUR`/`AED` expenses at locked monthly rates and allocates shared OPEX cleanly across both stores. |
+| **Bank & Wise Audit Trail** | Relies on manually typed expense lists that miss auto-renewed SaaS charges and transfer fees. | Matches raw bank and Wise statement lines against expense IDs in `05_Bank_Wise_Recon` and surfaces open exceptions on `07_Monthly_Review`—while leaving final accounting dispositions and CPA tax sign-offs under user control. |
 
 ---
 
-## Who This Is For: Target E-Commerce Roles & Use Cases
+## Who Uses It & Supported Scenarios
 
-This **Shopify P&L template and reconciliation tool** is tailored for specific e-commerce operators and finance professionals who need enterprise-grade visibility without enterprise software bloat:
+### Intended Users
+* **Multi-Store Shopify & Shopify Plus Brand Owners:** Manage two regional storefronts (e.g., International in `USD` and Europe in `EUR`) with consolidated unit economics and fair shared-overhead allocation.
+* **E-Commerce Fractional CFOs & Finance Managers:** Deliver a standardized monthly management P&L, MoM variance summary, and exception review package for founders or investors.
+* **Cross-Border E-Commerce Bookkeepers & Accountants:** Reconcile Shopify CSV exports, multi-currency expenses, and Wise/bank payouts before closing the general ledger in Xero or QuickBooks.
+* **DTC Operations & Merchandising Managers:** Audit true SKU and Bundle BOM landed margins before setting paid acquisition ROAS/CPA targets.
+* **Hands-On Solo Founders & Analysts:** Run a transparent, macro-free Excel dynamic-array financial model locally without recurring accounting-connector subscriptions.
 
-- **Multi-Store Shopify & Shopify Plus Brand Owners:** Managing separate regional storefronts (e.g., North America in USD, UK/EU in EUR, MENA in AED) who need a consolidated view of true net profit and shared overhead allocation.
-- **E-Commerce Fractional CFOs & Finance Managers:** Tasked with building a standardized, audit-ready **monthly management reporting package** and variance analysis for DTC founders or board investors without spending 20 hours cleaning CSV files.
-- **Cross-Border E-Commerce Bookkeepers & Accountants:** Who need a structured **Shopify-to-Bank/Wise reconciliation worksheet** to catch missing invoices, duplicate payouts, and multi-currency FX discrepancies before closing the general ledger in Xero or QuickBooks.
-- **DTC Operations & Merchandising Managers:** Who frequently launch promotional kits, multipacks, and seasonal bundles and need an accurate **SKU & Bundle COGS calculator** to protect gross margins before approving ad spend targets.
-- **Bootstrapped Solo Founders & Analysts (Zero Macros / No-Code):** Who want an immediate, transparent **Excel 365 dynamic-array financial model** (zero VBA macros, zero security popups) or a zero-setup browser tool to audit store unit economics today.
+### Supported Scenarios
+* **Monthly Dual-Store Close & Executive Review:** Turning raw monthly Shopify product CSVs, expense logs, and bank/Wise statements into side-by-side store P&Ls and MoM variance reports.
+* **Promotional Bundle & Kit Margin Audits:** Verifying true gross margin on multipacks and seasonal kits whenever supplier landed costs change.
+* **Wise & Corporate Card Leak Detection:** Identifying forgotten SaaS renewals, FX transfer fees, or duplicate transaction postings before closing the month.
+* **Cross-Border Regional Capital Allocation:** Comparing International (`USD`) vs. European (`EUR`) store net profitability on a consistent FX and shared-OPEX basis.
+
+### Scope Boundaries & Limitations
+This workbook is an **offline monthly management P&L and financial reconciliation tool** for dual-store Shopify operations. Out of the box, it is **not** intended as:
+* A statutory general ledger (GL), tax filing system (VAT/GST/sales tax), certified public accounting (CPA) audit substitute, or formal GAAP/IFRS inventory valuation sub-ledger.
+* A live Shopify API, Wise API, or bank-feed automated ETL sync platform (monthly CSVs are imported manually into the designated tabs).
+* A real-time cash-flow forecasting tool covering future 12-week liquidity commitments *(for forward 12-week cash forecasting, see [shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit) under Companion Tools below)*.
+* **Excel Compatibility:** Requires **Microsoft 365** or **Excel 2021+ / Excel 2024** (desktop or web) supporting dynamic-array formulas (`XLOOKUP`, `XMATCH`, `FILTER`, `#` spill operator). Legacy Excel 2016 and Excel 2019 are not compatible.
 
 ---
 
-## Why I Built This E-Commerce Financial Engine
-
-Two Shopify stores can appear highly profitable in isolation while the underlying accounting records tell a completely different story. Product-level CSV exports frequently fail to reconcile with the Shopify Analytics overview. A high-volume Bundle may contain three physical products but carry zero component-level COGS in the system. Shared SaaS subscriptions may hit one corporate card even though two regional storefronts rely on them. Meanwhile, Wise and bank statements routinely reveal operating charges that never reached the manual expense tracker.
-
-These are not minor spreadsheet-formatting annoyances—they directly distort your **reported net margin** and trigger costly mistakes in **paid acquisition budgets (CAC/ROAS)**, **SKU pricing strategy**, **international store expansion**, and **operating cash flow management**.
-
-I engineered this workbook as **productized financial reasoning**: a repeatable, formula-driven pipeline covering SKU cost mapping, multi-currency FX normalization, shared OPEX allocation, bank statement reconciliation, and month-over-month variance analysis. Instead of rebuilding fragile formulas every month-end, you follow a locked operational sequence and focus 100% of your energy on investigating the exceptions surfaced by the engine.
-
----
-
-## Technical Details & Excel Workbook Architecture
+## Technical Details
 
 <details>
-<summary><strong>Click to expand: For technical reviewers, financial modelers, Excel practitioners, and collaborators</strong></summary>
+<summary><strong>For technical reviewers, financial modelers, Excel practitioners, and collaborators</strong></summary>
 
 ### Workbook Architecture (7-Sheet Modular Design)
 
-The Excel workbook contains seven core worksheets organized into four strict operational layers (Control, Input, Reconciliation/Calculation, and Executive Output):
+The Excel workbook organizes seven worksheets across four operational layers (Control, Input, Reconciliation/Calculation, and Executive Output):
 
 | Operational Layer | Worksheet Tab Name | Core Accounting & Data Responsibility |
 | :--- | :--- | :--- |
-| **1. Control & Validation** | `01_Control_Settings` | Reporting periods, base currencies, FX exchange rates, shared OPEX allocation ratios, variance tolerances, and global validation status dashboard. |
-| **2. Sales Data Input** | `02_Shopify_Sales_Import` | Official Shopify monthly summary inputs, raw SKU-level CSV imports, SKU normalization, and platform sales reconciliation. |
+| **1. Control & Validation** | `01_Control_Settings` | Reporting periods, base currencies, locked FX rates, shared OPEX allocation ratios, variance tolerances, margin alert triggers, and global validation status panel. |
+| **2. Sales Data Input** | `02_Shopify_Sales_Import` | Official Shopify monthly summary inputs, raw SKU-level CSV imports, SKU normalization, and top-down platform sales reconciliation. |
 | **3. Product Cost Master** | `03_Product_Cost_Master` | Individual SKU landed unit costs, Bundle Bills of Materials (BOM), dynamic Bundle COGS rollups, and missing-cost validation. |
 | **4. Multi-Currency OPEX** | `04_Expense_FX_Input` | Operating expense categorization, multi-currency FX conversion (`USD`/`EUR`/`AED`), store-specific vs. shared cost rules, and input validation. |
-| **5. Bank & Wise Audit** | `05_Bank_Wise_Recon` | Corporate bank and Wise CSV statement imports, automated expense ID matching, discrepancy flagging, and manual audit disposition logs. |
-| **6. P&L Engine** | `06_PL_Calculation` | Automated dual-store Profit & Loss statements, gross/net margin metrics, month-over-month (MoM) variance calculations, and margin alerts. |
-| **7. Executive Output** | `07_Monthly_Review` | Board-ready management summaries, core KPI scorecards, and dynamically filtered lists of unresolved reconciliation exceptions. |
+| **5. Bank & Wise Audit** | `05_Bank_Wise_Recon` | Corporate bank and Wise CSV statement imports, automated expense ID matching, discrepancy/duplicate flagging, and manual audit disposition logs. |
+| **6. P&L Engine** | `06_PL_Calculation` | Automated dual-store Profit & Loss statements, gross/net margin metrics, average profit per order, MoM variance calculations, and margin alerts. |
+| **7. Executive Output** | `07_Monthly_Review` | Management summaries, core KPI scorecards, and dynamically filtered lists of unresolved reconciliation exceptions. |
 
-#### Data Flow Architecture
+### Data Flow Architecture
 
 ```text
 01_Control_Settings
     │
-    ├── Reporting periods, currencies, FX rates, thresholds
+    ├── Reporting periods, currencies, FX rates, OPEX splits, tolerances
     │
     ▼
 02_Shopify_Sales_Import ───────┐
@@ -165,54 +192,21 @@ The Excel workbook contains seven core worksheets organized into four strict ope
     │                          ▲
     └── Reconciliation status ─┘
 
-Validation results feed into the global status panel in 01_Control_Settings.
+Validation checks feed into the Global Validation Status Panel in 01_Control_Settings.
 ```
 
-#### Formula-Driven Calculation Model (No VBA / Dynamic Arrays)
+### Browser Trial Architecture vs. Excel Workbook
 
-The workbook relies exclusively on modern **Microsoft Excel 365 / Excel 2021+ dynamic-array formulas** to eliminate manual row-dragging and macro security risks:
+The GitHub Pages trial (`https://hyvoid.github.io/shopify-Financial-Reconciliation/`) provides a client-side browser preview demonstrating the dual-store P&L structure and reconciliation concepts on pre-loaded sample data. It does not replicate the seven-worksheet Excel architecture, persistent `03_Product_Cost_Master` BOM maintenance, full `05_Bank_Wise_Recon` CSV statement matching and disposition logs, or local `.xlsx` monthly archiving.
 
-- `XLOOKUP` and `XMATCH` for high-speed SKU cost lookups, currency rate pairing, expense category mapping, and bank transaction ID matching.
-- `SUMIFS` and `COUNTIFS` for period-specific revenue aggregation, multi-component Bundle BOM cost rollups, and duplicate transaction ID detection.
-- `FILTER` for dynamically generating real-time lists of unmatched bank/Wise transactions in the executive review tab.
-- `IF` and `ABS` for automated tolerance checks and exception classification.
-- The `#` dynamic spill operator for referencing expandable calculation arrays cleanly.
+### Illustrative Multi-Store Case Study Parameters
 
-*System Compatibility Note: Requires Microsoft 365 or Excel 2021 (and later) desktop/web versions supporting dynamic arrays. Legacy Excel versions (2016/2019) without dynamic spill support are not compatible.*
+*The following parameters illustrate a dual-store setup managing an International Shopify store (`USD`) alongside a European Shopify store (`EUR`):*
 
-### Three Accounting Traps That Catch Experienced E-Commerce Operators
-
-#### Trap 1: Revenue Looks Accurate, but Product Gross Margin Is Overstated
-- **Commercial Decision:** Scale Meta/TikTok ad spend aggressively because a promotional Bundle shows an 80%+ gross margin.
-- **Hidden Failure:** The Shopify sales export captures the Bundle revenue, but the Product Cost Master lacks a mapped Bill of Materials (BOM) or valid component unit costs.
-
-| Unit Economics Metric | Incomplete BOM Cost Mapping | Accurate Component Costing |
-| :--- | :--- | :--- |
-| **Bundle Retail Revenue** | $60.00 | $60.00 |
-| **Recorded Landed COGS** | $0.00 (Unmapped) | $30.00 ($18 + $12 components) |
-| **Reported Gross Profit** | $60.00 | $30.00 |
-| **Reported Gross Margin** | **100.0%** (Illusion) | **50.0%** (Reality) |
-
-- **Engine Safeguard:** Maps every Bundle SKU to its underlying child SKUs and quantities, flagging any unmapped component in `01_Control_Settings` before P&L review.
-
-#### Trap 2: The Store With Higher Reported Net Profit Is Being Subsidized
-- **Commercial Decision:** Shift inventory and marketing capital toward the European store because its reported net margin beats the International store.
-- **Hidden Failure:** Shared operating expenses (e.g., a $1,000 software suite) are booked entirely against the International store, or converted using inconsistent exchange rates.
-- **Engine Safeguard:** Standardizes shared OPEX via configurable allocation splits (e.g., 60% International / 40% European) and converts allocated costs using locked reporting exchange rates.
-
-#### Trap 3: A "Clean" Expense Ledger Masks Unrecorded Bank Withdrawals
-- **Commercial Decision:** Approve the monthly P&L distribution because every line item typed into the expense tab has a valid category and receipt.
-- **Hidden Failure:** Internal ledger validation cannot detect expenses that were never entered in the first place (e.g., auto-billed SaaS tools or Wise FX fees).
-- **Engine Safeguard:** Forces a transaction-level cross-check against raw bank and Wise CSV exports, isolating unmatched outflows for human disposition (e.g., missing expense vs. internal balance transfer).
-
-### Illustrative Multi-Store Case Study Scenario
-
-Consider an e-commerce operator managing an International Shopify store (reporting in `USD`) and a European Shopify store (reporting in `EUR`):
-
-| Model Parameter / Business Assumption | Configured Case Study Value |
+| Model Parameter / Business Assumption | Illustrative Configuration |
 | :--- | :--- |
-| **International Store Monthly Orders** | 1,400 orders |
-| **European Store Monthly Orders** | 800 orders |
+| **International Store Monthly Orders** | `1,400` orders |
+| **European Store Monthly Orders** | `800` orders |
 | **International Store Base Currency** | `USD` |
 | **European Store Base Currency** | `EUR` |
 | **USD-to-EUR Reporting Exchange Rate** | `0.9091` |
@@ -220,11 +214,17 @@ Consider an e-commerce operator managing an International Shopify store (reporti
 | **Reconciliation Variance Tolerance** | `5.00` (in base reporting currency) |
 | **Target Net Profit Margin Benchmark** | `15.0%` |
 
-### Formula Reference & Audit Rules
+### Formula Reference & Macro-Free Dynamic-Array Stack
 
-#### 1. Dynamic Bundle BOM Cost Calculation
+The workbook contains **zero VBA macros** and relies exclusively on native modern Excel functions:
 
-**Business purpose:** Roll up the exact landed cost of a Bundle from its child component SKUs dynamically.
+* `XLOOKUP` and `XMATCH` — SKU cost lookups, currency rate pairing, expense category mapping, and bank transaction ID matching.
+* `SUMIFS` and `COUNTIFS` — Period-specific revenue aggregation, multi-component Bundle BOM cost rollups, and duplicate transaction ID detection.
+* `FILTER` — Dynamically extracting unresolved bank/Wise reconciliation exceptions onto `07_Monthly_Review`.
+* `IF` and `ABS` — Automated tolerance checks and exception classification.
+* `#` spill operator — Referencing expandable dynamic-array ranges cleanly without manual row dragging.
+
+#### Reference Formula Pattern: Dynamic Bundle BOM Cost Rollup (`03_Product_Cost_Master`)
 
 ```excel
 =IF(A18:A200="",0,
@@ -233,82 +233,79 @@ Consider an e-commerce operator managing an International Shopify store (reporti
       0))
 ```
 
-*Key dependencies: Accurate Bundle classification in `03_Product_Cost_Master`, valid child SKU mappings, populated component quantities, and verified unit costs.*
+*(Note: Ensure the Bundle classification string literal matches the exact SKU-type label configured in `03_Product_Cost_Master` in your delivered workbook, with verified child SKU mappings, component quantities, and unit landed costs.)*
 
-#### 2. Automated Control & Validation Framework
+### Automated Control & Validation Framework
 
 | Validation Domain | Automated Check Performed | Financial Risk Mitigated |
 | :--- | :--- | :--- |
-| **Reporting Period Lock** | Verifies selected month against imported CSV transaction dates. | Prevents cross-period cutoff contamination in monthly P&Ls. |
-| **Shopify Sales Integrity** | Compares summed CSV SKU revenue against manual Shopify summary totals. | Detects truncated CSV exports or missing store attribution. |
-| **SKU & Bundle Costing** | Checks that all active SKUs and Bundle BOM components have non-zero unit costs. | Eliminates overstated gross profit caused by unmapped COGS. |
-| **Multi-Currency FX** | Validates currency ISO codes (`USD`, `EUR`, `AED`) and positive conversion rates. | Prevents broken currency math across international stores. |
-| **Shared OPEX Splits** | Confirms store allocation percentages sum to 100% where applicable. | Prevents double-counting or omitting shared overhead costs. |
-| **Bank & Wise Matching** | Flags unmatched statement lines, duplicate IDs, and variances above tolerance. | Ensures complete capture of real cash outflows and fees. |
+| **Reporting Period Lock** | Verifies selected month against imported CSV transaction dates | Prevents cross-period cutoff contamination in monthly P&Ls |
+| **Shopify Sales Integrity** | Compares summed CSV SKU revenue against entered official Shopify monthly summaries | Detects truncated CSV exports or missing store attribution |
+| **SKU & Bundle Costing** | Checks that all active SKUs and Bundle BOM components have valid non-zero unit costs | Eliminates overstated gross margins caused by unmapped COGS |
+| **Multi-Currency FX** | Validates currency ISO codes (`USD`, `EUR`, `AED`) and positive conversion rates | Prevents broken currency math across international stores |
+| **Shared OPEX Splits** | Confirms store allocation percentages total $100\%$ where applicable | Prevents double-counting or omitting shared overhead |
+| **Bank & Wise Matching** | Flags unmatched statement lines, duplicate transaction IDs, and amount variances above tolerance | Ensures complete capture of real cash outflows and fees |
 
-### Operational Safeguards & Best Practices
+### Operational Safeguards & Software Compatibility
 
-- **Preserve Raw CSV Exports:** Archive untouched monthly Shopify, Wise, and bank CSV files alongside each dated Excel workbook copy for audit traceability.
-- **Strict Separation of Inputs & Formulas:** Never hardcode numbers over dynamic-array spill ranges (`#`); log all adjustments through designated input columns.
-- **Document Audit Dispositions:** When an unmatched bank transaction is confirmed as an internal transfer or prior-period accrual, record the exact reason in `05_Bank_Wise_Recon`.
+* **Excel Version:** Requires **Microsoft 365** or **Excel 2021+ / Excel 2024** (desktop or web) supporting dynamic-array spill behavior (`XLOOKUP`, `XMATCH`, `FILTER`, `#`). Excel 2016, Excel 2019, and earlier versions are not compatible.
+* **Preserve Raw Exports:** Archive untouched monthly Shopify, Wise, and corporate bank CSVs alongside each dated `.xlsx` workbook copy.
+* **Protect Dynamic Spill Areas:** Never type static values over `#` dynamic-array output ranges; enter adjustments only in designated input columns and document manual dispositions (such as internal transfers or prior-period accruals) in `05_Bank_Wise_Recon`.
 
 </details>
 
 ---
 
-## About the Creator & Theseus Workshop
+## Questions, Feedback & Ongoing Product Updates
 
-I build lightweight, high-traceability **business decision-support tools and financial models** for operators who outgrow basic spreadsheets but do not need bloated enterprise ERP systems. Every tool is designed around one central question: *What disconnected data needs to be brought together right now to make the next commercial decision with confidence?*
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-### Explore More E-Commerce & Financial Decision Tools
-* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
-* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition still create equity value after renovation and operating assumptions? — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared costs being allocated fairly across entities or are some assets overburdened while others escape their true cost exposure? — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
-* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on their entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-* **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which operational commitments will create a cash problem in the next twelve weeks? — Connect Shopify sales bank transactions advertising spend and inventory purchasing into a unified cash flow decision framework.
-* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed in the business this period and which products or keywords drove the change? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are actually profitable after all manufacturing costs are allocated and which are destroying margin? — Allocate factory labor utilities overhead and material costs to every SKU for true unit manufacturing economics.
-* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies? — Reconstruct true order-level profitability by reconciling sales payouts shipping costs payment fees and marketplace commissions across multi-channel e-commerce operations.
-* **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after all ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are actually profitable after all costs, fees, and currency conversion? — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are actually profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-* **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is actually owed today after years of transfers and accrued interest? — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
-* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated? — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become a bankable investment? — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier to stay competitive and profitable? — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-* **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for? — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions to expose SKU-level net margin.
-* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close? — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** Use the **Report a bug** issue form under this repository's **Issues** tab *(include your workbook version, Excel version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, raw Shopify exports, customer or order details, bank or Wise statements, account numbers, payout references, payment credentials, supplier invoices, or confidential margins in public GitHub issues or discussions. Use synthetic transactions and fictitious IDs. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use synthetic data whenever uncertain.*
 
 ---
 
-## Questions, Feedback & Product Updates
+## About Theseus Workshop
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-## Privacy & Data Handling Notice
+- **Get this tool:** [Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+### Companion Tools
 
-Do not publish raw Shopify exports, customer or order details, bank statements, account numbers, payout references, payment credentials, supplier invoices, or confidential margins. Use synthetic transactions and fictitious IDs.
+If your multi-store Shopify close connects to short-term liquidity forecasting, multi-channel order margins, or cross-entity overhead allocation, these adjacent tools cover related workflows:
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connects Shopify sales, bank transactions, advertising spend, and inventory purchasing to spot cash crunches over the next 12 weeks.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies for order-level profitability.
+- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Distributes shared supplier invoices across multiple legal entities and operating units using configurable, auditable allocation methodologies.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measures cross-border trade profitability end to end after foreign exchange effects.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts upcoming cash liquidity under changing operational and financial assumptions.
+
+---
 
 ## License
 
-This project is released under the **Apache License 2.0**. See the [LICENSE — Apache 2.0 Open-Source Licensing Terms](./LICENSE) file for full permissions and redistribution terms.
+The files in this repository are licensed under the **Apache License 2.0**.
+
+See the [LICENSE](./LICENSE) file for the complete license terms. You are free to use, modify, and distribute repository materials covered by this license in accordance with its terms. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your monthly financial reviews clearer, smoother, and more rewarding.
