@@ -6,7 +6,7 @@ A **Shopify Dual-Store P&L Analysis and Financial Reconciliation Excel Template 
 
 **Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/) — Explore a representative dual-store P&L and reconciliation workflow in your browser with pre-loaded sample data. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, permanent SKU and Bundle BOM master maintenance, full Wise/bank CSV matching, or offline month-end archiving.
 
-**Use the Excel workbench:** [Get the Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel) — Run repeatable month-end close reconciliations locally on your own Shopify exports and bank statements, customize store FX rates and shared OPEX splits, and retain permanent offline financial records.
+**Use the Excel workbench:** [Get the Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation) — Run repeatable month-end close reconciliations locally on your own Shopify exports and bank statements, customize store FX rates and shared OPEX splits, and retain permanent offline financial records.
 
 ---
 
@@ -17,7 +17,7 @@ The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience
 | Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
 | :--- | :---: | :---: |
 | **Best For** | Exploring the dual-store P&L and reconciliation logic on sample data | Running recurring monthly bookkeeping closes, Bundle costing, and bank/Wise audits on real store data |
-| **Access & Format** | Free browser walkthrough (no installation or signup required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)) |
+| **Access & Format** | Free browser walkthrough (no installation or signup required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation)) |
 | **Privacy & Offline Use** | Runs in a web browser; use synthetic test figures only | Runs fully offline on your local computer; sales exports, unit costs, and bank statements stay in your own files |
 | **Save & Month-End Archiving** | Session-based trial only | Save dated local monthly snapshots and roll baseline P&L comparisons forward every cycle |
 | **Sales-to-Platform Reconciliation** | Representative preview | Dedicated `02_Shopify_Sales_Import` cross-checking raw SKU CSV totals against official Shopify monthly summaries |
@@ -27,7 +27,7 @@ The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience
 | **Dual-Store P&L & MoM Variance** | Basic summary view | Full `06_PL_Calculation` and `07_Monthly_Review` with MoM profit/margin shifts and dynamic unresolved-exception lists |
 | **Formula Transparency & Macro-Free Design** | Fixed web interface | Inspectable native Excel dynamic-array formulas (`XLOOKUP`, `XMATCH`, `SUMIFS`, `COUNTIFS`, `FILTER`); zero VBA macros |
 
-*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel).*
+*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation).*
 
 ---
 
@@ -66,7 +66,7 @@ Inspect the **Global Validation Status Panel** in `01_Control_Settings` before r
 ### Step 4: Review Dual-Store P&L, MoM Variance & Archive Monthly (`06_PL_Calculation` & `07_Monthly_Review`)
 Inspect side-by-side store P&L statements and MoM variance tables in `06_PL_Calculation`, then review executive KPIs and any remaining open reconciliation items in `07_Monthly_Review`. Save a dated local archive of the workbook alongside your raw CSV exports to preserve a clean audit trail.
 
-> **Browser Demo vs. Full Excel Scope:** You can preview the dual-store P&L layout and core logic with sample inputs in the [Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/). Importing your own Shopify and Wise/bank CSVs, maintaining permanent SKU and Bundle BOM tables, documenting reconciliation dispositions, and archiving monthly closes require the [Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel).
+> **Browser Demo vs. Full Excel Scope:** You can preview the dual-store P&L layout and core logic with sample inputs in the [Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/). Importing your own Shopify and Wise/bank CSVs, maintaining permanent SKU and Bundle BOM tables, documenting reconciliation dispositions, and archiving monthly closes require the [Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation).
 
 ---
 
@@ -275,7 +275,7 @@ This product is maintained and improved through practical use and user feedback.
 
 Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-- **Get this tool:** [Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-pnl-reconciliation-excel)
+- **Get this tool:** [Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation)
 - **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
 ### Companion Tools
@@ -283,7 +283,7 @@ Theseus Workshop turns established business and operational logic into practical
 If your multi-store Shopify close connects to short-term liquidity forecasting, multi-channel order margins, or cross-entity overhead allocation, these adjacent tools cover related workflows:
 
 - **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connects Shopify sales, bank transactions, advertising spend, and inventory purchasing to spot cash crunches over the next 12 weeks.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies for order-level profitability.
+- **[E-commerce-Profit-Margin](https://github.com/HyVoid/E-commerce-Profit-Margin)** — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies for order-level profitability.
 - **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Distributes shared supplier invoices across multiple legal entities and operating units using configurable, auditable allocation methodologies.
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measures cross-border trade profitability end to end after foreign exchange effects.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts upcoming cash liquidity under changing operational and financial assumptions.
