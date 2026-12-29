@@ -4,9 +4,9 @@
 
 A **Shopify Dual-Store P&L Analysis and Financial Reconciliation Excel Template (`.xlsx`)** built for multi-store Shopify operators, e-commerce bookkeepers, and Fractional CFOs. It transforms fragmented **Shopify product-level sales CSV exports**, **SKU and Bundle Bill of Materials (BOM) landed costs**, **multi-currency operating expenses (`USD`, `EUR`, `AED`)**, and **bank or Wise statement CSVs** into a traceable, side-by-side monthly management P&L and exception audit—without macros or enterprise ERP overhead.
 
-**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/) — Explore a representative dual-store P&L and reconciliation workflow in your browser with pre-loaded sample data. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, permanent SKU and Bundle BOM master maintenance, full Wise/bank CSV matching, or offline month-end archiving.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/shopify-Financial-Reconciliation/). Explore a representative dual-store P&L and reconciliation workflow in your browser with pre-loaded sample data. This browser trial demonstrates the problem-solving logic; it does not include the full seven-worksheet Excel architecture, permanent SKU and Bundle BOM master maintenance, full Wise/bank CSV matching, or offline month-end archiving.
 
-**Use the Excel workbench:** [Get the Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation) — Run repeatable month-end close reconciliations locally on your own Shopify exports and bank statements, customize store FX rates and shared OPEX splits, and retain permanent offline financial records.
+**Use the Excel workbench:** [Get the Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation). Run repeatable month-end close reconciliations locally on your own Shopify exports and bank statements, customize store FX rates and shared OPEX splits, and retain permanent offline financial records.
 
 ---
 
@@ -271,12 +271,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Shopify Dual-Store P&L & Financial Reconciliation Excel Workbook](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View Shopify Dual-Store P&L & Financial Reconciliation Engine in the Workshop](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -298,14 +299,19 @@ See the [LICENSE](./LICENSE) file for the complete license terms. You are free t
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Shopify Dual-Store P&L & Financial Reconciliation Engine in the Workshop](https://theseusworkshop.com/l/wtrch?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=shopify-Financial-Reconciliation) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your monthly financial reviews clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
